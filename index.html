@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Picker App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="picker-section">
+            <h1>Color Picker</h1>
+            
+            <div class="color-display">
+                <div class="color-box" id="colorBox"></div>
+                <input type="color" id="colorInput" value="#3498db">
+            </div>
+            
+            <div class="color-info">
+                <p>Current Color: <span id="colorValue">#3498db</span></p>
+                <button id="saveBtn" class="btn">Save Color</button>
+                <button id="clearBtn" class="btn btn-secondary">Clear History</button>
+            </div>
+            
+            <div class="history-section">
+                <h2>Color History</h2>
+                <div id="colorHistory" class="color-history"></div>
+                <p id="historyEmpty" class="empty-message">No colors saved yet</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

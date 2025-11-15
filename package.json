@@ -1,0 +1,12 @@
+{
+  "name": "color-picker-app",
+  "version": "1.0.0",
+  "description": "A color picker app with color history",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html"
+  },
+  "keywords": ["color", "picker", "app"],
+  "author": "",
+  "license": "ISC"
+}
